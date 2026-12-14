@@ -6,6 +6,7 @@ data/raw/
 data/processed/
 data/final_test/
 data/
+site_data_local/
 
 # Python clutter
 __pycache__/

@@ -84,6 +84,13 @@ def test_default_run_all_excludes_sealed_inputs_and_results_are_invariant(tmp_pa
         monkeypatch.setattr(run_all.diagnostics, "run_diagnostics", lambda: (0, "synthetic diagnostics"))
         monkeypatch.setattr(run_all.backtest, "run_backtest", lambda: (0, "synthetic backtest"))
         monkeypatch.setattr(run_all.noise_stationarity, "run_stage4c", lambda: (0, "synthetic stage4c"))
+        monkeypatch.setattr(run_all.quality, "run_quality", lambda *_args: {
+            "validation_checks": [{"passed": True}], "reconcile": {"exit_code": 0}})
+        monkeypatch.setattr(run_all.lifecycle, "run_lifecycle", lambda *_args: (None, {"sessions": 1}))
+        monkeypatch.setattr(run_all.run_record, "create_record", lambda *_args, **_kwargs: {})
+        monkeypatch.setattr(run_all.run_record, "record_hash", lambda *_args: "synthetic")
+        monkeypatch.setattr(run_all.run_record, "write_record", lambda *_args, **_kwargs: "synthetic")
+        monkeypatch.setattr(run_all.export_site, "build_export", lambda *_args, **_kwargs: None)
         result = run_all.run_pipeline(reconcile_fn=lambda **_kwargs: reconcile.ReconcileResult(
             0, "OVERALL: PASS", pd.date_range("2026-11-30", periods=1)))
         capsys.readouterr()

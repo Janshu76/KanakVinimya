@@ -117,9 +117,12 @@ def test_run_all_marks_downstream_not_performed_when_reconcile_cannot_run(tmp_pa
                         lambda folders: ([tmp_path / "BhavCopy_06112026.xls"], {tmp_path: 1}))
     monkeypatch.setattr(run_all.build_dataset, "main", lambda files: 0)
     monkeypatch.setattr(run_all.validate, "validate", lambda data, config: True)
+    monkeypatch.setattr(run_all.run_record, "create_record", lambda *_args, **_kwargs: {})
+    monkeypatch.setattr(run_all.run_record, "write_record", lambda *_args, **_kwargs: "synthetic")
     unavailable = reconcile.ReconcileResult(2, "RECONCILE: ERROR: no report")
     assert run_all.run_pipeline(reconcile_fn=lambda **kwargs: unavailable) == 1
     output = capsys.readouterr().out
     assert "reconcile        FAIL" in output
     assert "normalize        NOT PERFORMED" in output
     assert "pairs            NOT PERFORMED" in output
+    assert "export_site      NOT PERFORMED" in output

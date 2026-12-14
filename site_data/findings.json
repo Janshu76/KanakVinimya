@@ -1,0 +1,19 @@
+{
+  "generated_from_run": "e1e0981103ce947e0364f7afb8eb3a6809860b5497a4b84cbaddbacd1317ebd4",
+  "headline_template": [
+    {
+      "fees_per_trade": 296.7383019407407,
+      "gross_edge_per_trade": 213.77777777777777,
+      "headline_net": -2239.9341524,
+      "pair": "GOLDGUINEA/GOLDTEN"
+    },
+    {
+      "fees_per_trade": 144.16390186580645,
+      "gross_edge_per_trade": -45.483870967741936,
+      "headline_net": -5879.080957839999,
+      "pair": "GOLDPETAL/GOLDTEN"
+    }
+  ],
+  "schema_version": 1,
+  "stopped_search_statement": "NOT PROMISING - stop signal search on this data"
+}

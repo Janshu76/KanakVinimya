@@ -9,8 +9,8 @@ read from `config/contracts.yaml` and must be verified before normalization.
 From the repository root in PowerShell:
 
 ```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$PYTHON = 'C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe'
+& $PYTHON -m pip install -r requirements.txt
 ```
 
 The canonical folders are defined in `pipeline/paths.py`: `data/raw/` for
@@ -27,26 +27,50 @@ pass `--reference PATH` to override discovery.
 ## Run order
 
 ```powershell
-.\.venv\Scripts\python.exe -m pipeline.run_all
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.run_all
 ```
 
-`run_all` executes inventory, build, validation, reconciliation, normalization,
-pair analysis, the descriptive Stage 3 baseline signal, and research-only Stage
-4a diagnostics in order. It reports
-skipped steps explicitly and returns a nonzero status unless every step passes.
-Stage 3 signal parameters are registered in `config/stage3.yaml`; the development
-period runs from September through November 2026 and dates after November 30 are
-sealed. Stage 4a reads `signals.parquet` and writes `stage4a_report.txt` with
-combined, September-only, and October–November-only research views. The one-time
-`--final-test` option evaluates the sealed September period and writes a marker;
-it is not part of the default run. Individual stages remain available:
+`run_all` runs the development pipeline in order: input inventory and sealed
+count, dataset build, validation, reconciliation, normalization, pairs, Stage 3
+signals, Stage 4a diagnostics, the Stage 4b backtest, Stage 4c research, data
+quality report, lifecycle panel, public JSON export, then the run record. Files
+dated after November 30, 2026 are counted and held back; they are not analysed
+by the default run. Each step appears in the summary with a status and reason.
+Stage 3 signal parameters are registered in `config/stage3.yaml`; the fixed
+development period is September 1 through November 30, 2026. The one-time
+`--final-test` option is separate and is never part of the default run.
+
+Stage 5 outputs are:
+
+- `data/processed/data_quality_report.txt` and `.json`: daily row coverage,
+  ghost shares, the seven validation checks, reconciliation counts, input hashes,
+  specification warnings, and limitations.
+- `data/processed/lifecycle.parquet` and `lifecycle_summary.txt`/`.json`:
+  development-only contract/session state and contract summaries.
+- `data/processed/run_record.json`: run timestamp, Git state, Python/package
+  versions, config and input hashes, step status, row counts, and key output hashes.
+- `python -m pipeline.verify_run`: verifies the recorded inputs/configs and
+  prints `MATCH` or a list of mismatches.
+- `site_data/`: deterministic public JSON and `SCHEMA.md`. Public data omits
+  quoted prices, absolute volume, open interest, and exchange value. The JSON
+  includes a counts-only final-test summary.
+- `python -m pipeline.export_site --mode local`: writes the more detailed
+  lifecycle export to `site_data_local/`, which is ignored by Git.
+
+The public export can also be regenerated with `python -m pipeline.export_site`
+after a successful full run. Its `generated_from_run` value is the SHA-256 of
+the corresponding `run_record.json`.
+
+Individual stages remain available:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pipeline.build_dataset
-.\.venv\Scripts\python.exe -m pipeline.validate data/processed/gold_all.parquet config/contracts.yaml
-.\.venv\Scripts\python.exe -m pipeline.reconcile
-.\.venv\Scripts\python.exe -m pipeline.signals
-.\.venv\Scripts\python.exe -m pipeline.diagnostics
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.build_dataset
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.validate data/processed/gold_all.parquet config/contracts.yaml
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.reconcile
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.signals
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.diagnostics
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.verify_run
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.export_site
 ```
 
 The builder checks each filename date against the date inside its file and
@@ -57,8 +81,8 @@ After confirming quote units and purity for every required symbol in the MCX
 specification and recording those facts with `verified: true`, normalize:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pipeline.normalize data/processed/gold_all.parquet config/contracts.yaml data/processed/gold_normalized.parquet
-.\.venv\Scripts\python.exe -m pipeline.pairs data/processed/gold_normalized.parquet data/processed/pairs.parquet
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.normalize data/processed/gold_all.parquet config/contracts.yaml data/processed/gold_normalized.parquet
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pipeline.pairs data/processed/gold_normalized.parquet data/processed/pairs.parquet
 ```
 
 Normalization uses price per fine gram and excludes ghost rows from prices.
@@ -71,5 +95,5 @@ profitability claims.
 Run the synthetic, offline test suite from the repository root:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest
+C:\Users\jansh\AppData\Local\Programs\Python\Python312\python.exe -m pytest
 ```

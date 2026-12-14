@@ -1,0 +1,2442 @@
+{
+  "episodes": [
+    {
+      "R": 0.0013533440695396228,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 12,
+      "executable_h1": -0.0007486161440178724,
+      "executable_h3": -0.00011638552087017999,
+      "executable_h5": null,
+      "expiry_id": "E01",
+      "n_history": 13,
+      "optimistic_h1": 0.0013760914668962648,
+      "optimistic_h3": 0.001718832297117474,
+      "optimistic_h5": -0.00034356691463224365,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.938922879860195,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0031401385808507523,
+      "rolling_std": 0.0006079759777147086,
+      "start_date": "2026-09-18",
+      "z": -2.938922879860195
+    },
+    {
+      "R": 0.0010097771549073791,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": false
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": false
+        }
+      ],
+      "days_to_expiry": 5,
+      "executable_h1": null,
+      "executable_h3": null,
+      "executable_h5": null,
+      "expiry_id": "E01",
+      "n_history": 18,
+      "optimistic_h1": null,
+      "optimistic_h3": null,
+      "optimistic_h5": null,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.6934768900942476,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0029205903850931174,
+      "rolling_std": 0.000709422544968959,
+      "start_date": "2026-09-25",
+      "z": -2.6934768900942476
+    },
+    {
+      "R": 0.0035978357709091804,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 44,
+      "executable_h1": -0.0015295363512075077,
+      "executable_h3": -0.0013082201776138669,
+      "executable_h5": -0.0008458983147911462,
+      "expiry_id": "E02",
+      "n_history": 11,
+      "optimistic_h1": 0.001079757165050287,
+      "optimistic_h3": 0.0013680339841941089,
+      "optimistic_h5": -0.00029491546612478046,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.81829292566879,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0050519332478490405,
+      "rolling_std": 0.0005159497310219441,
+      "start_date": "2026-09-16",
+      "z": -2.81829292566879
+    },
+    {
+      "R": 0.0031480565847519597,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 42,
+      "executable_h1": -0.0015964969967576887,
+      "executable_h3": -0.001134175133934968,
+      "executable_h5": -0.0011839864243519092,
+      "expiry_id": "E02",
+      "n_history": 13,
+      "optimistic_h1": 0.0018178131703513296,
+      "optimistic_h3": 0.00015486372003244023,
+      "optimistic_h5": -0.0006660775546077089,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.829657330012103,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004911284187169853,
+      "rolling_std": 0.0006231240736171935,
+      "start_date": "2026-09-18",
+      "z": -2.829657330012103
+    },
+    {
+      "R": 0.002481979030144251,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 35,
+      "executable_h1": 0.0006604256583914508,
+      "executable_h3": -6.624586722179908e-05,
+      "executable_h5": 0.0006273793025479988,
+      "expiry_id": "E02",
+      "n_history": 18,
+      "optimistic_h1": 0.0012999043006071292,
+      "optimistic_h3": 0.002148150013423129,
+      "optimistic_h5": 0.002461067380971921,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.5048345644950976,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004581367136520093,
+      "rolling_std": 0.0008381344365547026,
+      "start_date": "2026-09-25",
+      "z": -2.5048345644950976
+    },
+    {
+      "R": 0.006362796597316991,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 16,
+      "executable_h1": 0.0004736868215676898,
+      "executable_h3": -0.0003243745057515861,
+      "executable_h5": 0.0007361613131520216,
+      "expiry_id": "E02",
+      "n_history": 20,
+      "optimistic_h1": 0.0011741205713548192,
+      "optimistic_h3": 0.001612930010926418,
+      "optimistic_h5": 0.0008806050998856453,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 3.0131895015924655,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004055496441080791,
+      "rolling_std": 0.0007657335043205201,
+      "start_date": "2026-10-14",
+      "z": 3.0131895015924655
+    },
+    {
+      "R": 0.0021248940180642467,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": false
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": false
+        }
+      ],
+      "days_to_expiry": 3,
+      "executable_h1": null,
+      "executable_h3": null,
+      "executable_h5": null,
+      "expiry_id": "E02",
+      "n_history": 20,
+      "optimistic_h1": null,
+      "optimistic_h3": null,
+      "optimistic_h5": null,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.257669390113498,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004608022677496636,
+      "rolling_std": 0.0007622408421702598,
+      "start_date": "2026-10-27",
+      "z": -3.257669390113498
+    },
+    {
+      "R": 0.003721498687290662,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 75,
+      "executable_h1": -0.0011743451407905088,
+      "executable_h3": 0.00032371861229245173,
+      "executable_h5": 3.007998775218096e-07,
+      "expiry_id": "E03",
+      "n_history": 11,
+      "optimistic_h1": 0.0015358874564327689,
+      "optimistic_h3": 0.0018949440715960485,
+      "optimistic_h5": 0.0012807750735097474,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.5195069106680865,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.005399609468472237,
+      "rolling_std": 0.0006660473023813211,
+      "start_date": "2026-09-16",
+      "z": -2.5195069106680865
+    },
+    {
+      "R": 0.003028929778145181,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 53,
+      "executable_h1": 0.002227089779852146,
+      "executable_h3": 0.002291093757542887,
+      "executable_h5": 0.0019908753064401758,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": 0.0002622769866923911,
+      "optimistic_h3": 0.0025671331716883784,
+      "optimistic_h5": 0.0020159056898884898,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.651287229995691,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004967906970930988,
+      "rolling_std": 0.0007313342631642963,
+      "start_date": "2026-10-08",
+      "z": -2.651287229995691
+    },
+    {
+      "R": 0.0029737368978919178,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 34,
+      "executable_h1": 0.002103097616753656,
+      "executable_h3": 0.0016786444088988123,
+      "executable_h5": 0.001036720346355689,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": -0.0008778432519051531,
+      "optimistic_h3": 0.0017416476066957234,
+      "optimistic_h5": 0.00015693980029003697,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.206072434978232,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004875428816561363,
+      "rolling_std": 0.0008620260552270623,
+      "start_date": "2026-10-27",
+      "z": -2.206072434978232
+    },
+    {
+      "R": 0.001736591801169434,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": false
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 6,
+      "executable_h1": null,
+      "executable_h3": null,
+      "executable_h5": null,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": -0.0006060223566105691,
+      "optimistic_h3": null,
+      "optimistic_h5": null,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.6487234377179623,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003827051371211201,
+      "rolling_std": 0.000789232858468163,
+      "start_date": "2026-11-24",
+      "z": -2.6487234377179623
+    },
+    {
+      "R": 0.00525536983338086,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 94,
+      "executable_h1": 0.0007720202412508275,
+      "executable_h3": 0.0018422933142279605,
+      "executable_h5": 0.0017238502633896268,
+      "expiry_id": "E04",
+      "n_history": 19,
+      "optimistic_h1": -0.0011583671230305142,
+      "optimistic_h3": -0.0014049938342222648,
+      "optimistic_h5": -0.00044428953016095816,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.923109447129571,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.007848548969399105,
+      "rolling_std": 0.0008871303599544278,
+      "start_date": "2026-09-28",
+      "z": -2.923109447129571
+    },
+    {
+      "R": 0.0020307091201973862,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 65,
+      "executable_h1": 0.0018687068545685391,
+      "executable_h3": 0.0005744221861955683,
+      "executable_h5": 0.000948244276754124,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": -9.331097542367292e-05,
+      "optimistic_h3": 0.0026569132778428046,
+      "optimistic_h5": 0.00045680025661599217,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.5486070200320925,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0048366305756076386,
+      "rolling_std": 0.0011009627743138366,
+      "start_date": "2026-10-27",
+      "z": -2.5486070200320925
+    },
+    {
+      "R": 0.005675006139045877,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 49,
+      "executable_h1": -0.0002372055714088498,
+      "executable_h3": 0.0006389568069046312,
+      "executable_h5": -0.0005445037216831291,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": 0.0001673985083616627,
+      "optimistic_h3": -0.00030517968303717113,
+      "optimistic_h5": 0.0006289926830099265,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.0469849714151724,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0034934701059572875,
+      "rolling_std": 0.0010657313383108994,
+      "start_date": "2026-11-12",
+      "z": 2.0469849714151724
+    },
+    {
+      "R": 0.006100862497292757,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 135,
+      "executable_h1": -0.001350775238372682,
+      "executable_h3": 9.706848738998824e-05,
+      "executable_h5": 0.0002516202251660847,
+      "expiry_id": "E05",
+      "n_history": 11,
+      "optimistic_h1": 0.0010802436661989743,
+      "optimistic_h3": 0.001545271334520767,
+      "optimistic_h5": 0.0008827066986101069,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.289967786177803,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.008697176680257934,
+      "rolling_std": 0.0011337776009935489,
+      "start_date": "2026-09-16",
+      "z": -2.289967786177803
+    },
+    {
+      "R": 0.0036108681210989574,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 123,
+      "executable_h1": 0.0004359182470664094,
+      "executable_h3": 0.0006438542284432046,
+      "executable_h5": 0.0006493614044223639,
+      "expiry_id": "E05",
+      "n_history": 19,
+      "optimistic_h1": 0.0002625402810913333,
+      "optimistic_h3": -0.000899473754810148,
+      "optimistic_h5": 0.00011512085584388342,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.369876126938329,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.008095492545727789,
+      "rolling_std": 0.001330798004347803,
+      "start_date": "2026-09-28",
+      "z": -3.369876126938329
+    },
+    {
+      "R": 0.0027113943662888094,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 120,
+      "executable_h1": -0.0007912736536906544,
+      "executable_h3": -0.0013569547871750956,
+      "executable_h5": 0.0006847959309923737,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.0018058682643446859,
+      "optimistic_h3": 0.0018113754403238451,
+      "optimistic_h5": 0.0004129172809635884,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.379725601554502,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.007427659056439243,
+      "rolling_std": 0.001981852314010338,
+      "start_date": "2026-10-01",
+      "z": -2.379725601554502
+    },
+    {
+      "R": 0.001737902568837234,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 94,
+      "executable_h1": 0.00019588158063256738,
+      "executable_h3": -0.0010858227575020298,
+      "executable_h5": -0.0005345753926371826,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.001011219617395439,
+      "optimistic_h3": 0.002957470770603963,
+      "optimistic_h5": 0.000999151149563203,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.6083754471134957,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003856286373988363,
+      "rolling_std": 0.0008121468124902778,
+      "start_date": "2026-10-27",
+      "z": -2.6083754471134957
+    },
+    {
+      "R": 0.0016632994287306432,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 88,
+      "executable_h1": -0.0005225069248049464,
+      "executable_h3": -0.0007439343578466186,
+      "executable_h5": 0.0004244414507804891,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.0010737542896697937,
+      "optimistic_h3": 0.0012433817007225535,
+      "optimistic_h5": 0.0005138756908340707,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.135649874070468,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0037374065901154426,
+      "rolling_std": 0.0009711831450309921,
+      "start_date": "2026-11-02",
+      "z": -2.135649874070468
+    },
+    {
+      "R": 0.004913932052722292,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 79,
+      "executable_h1": 0.0014193101630293851,
+      "executable_h3": 0.0008959498674826708,
+      "executable_h5": 0.0007017280727584204,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": -0.0016774723272570211,
+      "optimistic_h3": -0.0006515917251053247,
+      "optimistic_h5": -0.00019492931519837428,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.0781196873620496,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003058659673075527,
+      "rolling_std": 0.0008927649311680573,
+      "start_date": "2026-11-11",
+      "z": 2.0781196873620496
+    },
+    {
+      "R": 0.0069037958849849194,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 70,
+      "executable_h1": 0.0016622771608529106,
+      "executable_h3": 0.0008482894310297079,
+      "executable_h5": 0.0004734259416270519,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.0019959557215578913,
+      "optimistic_h3": 0.0006605556957908452,
+      "optimistic_h5": 0.004260660223556319,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.015332926490085,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003727385050892394,
+      "rolling_std": 0.001576122134631413,
+      "start_date": "2026-11-20",
+      "z": 2.015332926490085
+    },
+    {
+      "R": 0.006784502209416396,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": false
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 161,
+      "executable_h1": 0.00013319335559752558,
+      "executable_h3": -0.0007849452052860369,
+      "executable_h5": -0.0057991054260928005,
+      "expiry_id": "E06",
+      "n_history": 13,
+      "optimistic_h1": 0.0024938030496487107,
+      "optimistic_h3": 0.0035423570989682194,
+      "optimistic_h5": 0.002445350277762608,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.0261030385084235,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.009789052317984938,
+      "rolling_std": 0.0014829206863933395,
+      "start_date": "2026-09-18",
+      "z": -2.0261030385084235
+    },
+    {
+      "R": 0.0034791998329723067,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 151,
+      "executable_h1": 0.0008858379543967864,
+      "executable_h3": 0.0005641135908748453,
+      "executable_h5": 0.0024117155743572792,
+      "expiry_id": "E06",
+      "n_history": 19,
+      "optimistic_h1": -0.0003030498026612002,
+      "optimistic_h3": -0.002317234821029905,
+      "optimistic_h5": 0.00047232127629918226,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -4.228588546006732,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.009514845161383739,
+      "rolling_std": 0.0014273427794508867,
+      "start_date": "2026-09-28",
+      "z": -4.228588546006732
+    },
+    {
+      "R": -5.590680843282813e-05,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 120,
+      "executable_h1": 0.000154996447832856,
+      "executable_h3": -0.0020997664371753305,
+      "executable_h5": -0.0008509606063309759,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 0.003734556691622565,
+      "optimistic_h3": 0.0035742263342396904,
+      "optimistic_h5": 0.0037915100453960603,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.675991215986204,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0038442246513999767,
+      "rolling_std": 0.0014574530127504396,
+      "start_date": "2026-10-29",
+      "z": -2.675991215986204
+    },
+    {
+      "R": 0.006066551800040982,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 99,
+      "executable_h1": -0.0005130615360079971,
+      "executable_h3": -0.00034477913287117926,
+      "executable_h5": -0.0005054840925566885,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 0.0012328179686625675,
+      "optimistic_h3": 0.002966742678872321,
+      "optimistic_h5": 0.0015973200568228695,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.068736029530618,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003069175744568626,
+      "rolling_std": 0.0014488924699360703,
+      "start_date": "2026-11-19",
+      "z": 2.068736029530618
+    },
+    {
+      "R": 0.002177102560461942,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 159,
+      "executable_h1": 0.0010757399395487986,
+      "executable_h3": 0.0015594636940421602,
+      "executable_h5": 0.0027647831581537104,
+      "expiry_id": "E07",
+      "n_history": 10,
+      "optimistic_h1": -0.0014901417155504765,
+      "optimistic_h3": 0.00020122710106416008,
+      "optimistic_h5": 0.0008744968985648391,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.100394416056929,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.006118450517228299,
+      "rolling_std": 0.0018764799252158797,
+      "start_date": "2026-10-23",
+      "z": -2.100394416056929
+    },
+    {
+      "R": 0.005507717422476514,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 133,
+      "executable_h1": 0.0009709889373127846,
+      "executable_h3": 0.002230705415656252,
+      "executable_h5": 0.0007661273812986378,
+      "expiry_id": "E07",
+      "n_history": 20,
+      "optimistic_h1": 0.00013922210231826198,
+      "optimistic_h3": 0.0020542503382163964,
+      "optimistic_h5": -0.0011000120613822162,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.1401776888312574,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0029778711432195525,
+      "rolling_std": 0.0011820730084512287,
+      "start_date": "2026-11-18",
+      "z": 2.1401776888312574
+    },
+    {
+      "R": 0.0066077294838587305,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 126,
+      "executable_h1": -0.0013867965409508727,
+      "executable_h3": null,
+      "executable_h5": null,
+      "expiry_id": "E07",
+      "n_history": 20,
+      "optimistic_h1": 0.002005361544999116,
+      "optimistic_h3": 0.0006252266963126876,
+      "optimistic_h5": null,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.597165684274644,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003541623822164685,
+      "rolling_std": 0.001180558360315149,
+      "start_date": "2026-11-25",
+      "z": 2.597165684274644
+    },
+    {
+      "R": 0.001531854722564162,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 14,
+      "executable_h1": -0.0006557446423207907,
+      "executable_h3": -0.0007083514787990339,
+      "executable_h5": 6.168779973097236e-05,
+      "expiry_id": "E01",
+      "n_history": 11,
+      "optimistic_h1": 0.00030745964365508924,
+      "optimistic_h3": 0.0004887423312749429,
+      "optimistic_h5": 0.000551423671993057,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.525850640228366,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0029502607760844234,
+      "rolling_std": 0.0005615557907224559,
+      "start_date": "2026-09-16",
+      "z": -2.525850640228366
+    },
+    {
+      "R": 0.0011835697238984605,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 12,
+      "executable_h1": -0.0008896341664188876,
+      "executable_h3": -0.00011959488788888134,
+      "executable_h5": null,
+      "expiry_id": "E01",
+      "n_history": 13,
+      "optimistic_h1": 0.0008370273299406444,
+      "optimistic_h3": 0.0008997086706587585,
+      "optimistic_h5": -0.00019858251551090316,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.240678635922258,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0027556952019778514,
+      "rolling_std": 0.0007016291639841998,
+      "start_date": "2026-09-18",
+      "z": -2.240678635922258
+    },
+    {
+      "R": 0.004108193380878765,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 45,
+      "executable_h1": 0.0002291677455034634,
+      "executable_h3": 0.0004223035843001696,
+      "executable_h5": 6.9728698688458456e-06,
+      "expiry_id": "E02",
+      "n_history": 10,
+      "optimistic_h1": -0.0006160328585502828,
+      "optimistic_h3": -0.0016102963661546,
+      "optimistic_h5": -0.001014467094582608,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.2296969388834285,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004825170744898634,
+      "rolling_std": 0.0003215582133681864,
+      "start_date": "2026-09-15",
+      "z": -2.2296969388834285
+    },
+    {
+      "R": 0.002497897014724165,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 42,
+      "executable_h1": -0.0008207378203324948,
+      "executable_h3": 1.5816139441082906e-05,
+      "executable_h5": -1.4712640012356538e-05,
+      "expiry_id": "E02",
+      "n_history": 13,
+      "optimistic_h1": 0.0014165670919044867,
+      "optimistic_h3": 0.001001236377473163,
+      "optimistic_h5": 0.00025439656325756564,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.7670794567078425,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004582568432309656,
+      "rolling_std": 0.0005533919423635797,
+      "start_date": "2026-09-18",
+      "z": -3.7670794567078425
+    },
+    {
+      "R": 0.005373830192387182,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 17,
+      "executable_h1": 0.0007338810655489296,
+      "executable_h3": 0.0010702532389924519,
+      "executable_h5": 0.000363584791327933,
+      "expiry_id": "E02",
+      "n_history": 20,
+      "optimistic_h1": -0.00047194609637209693,
+      "optimistic_h3": 0.0003949105702674774,
+      "optimistic_h5": -0.00010484970010142883,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.834691060689543,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0038267251846014995,
+      "rolling_std": 0.0005457755270901892,
+      "start_date": "2026-10-13",
+      "z": 2.834691060689543
+    },
+    {
+      "R": 0.0026383518061070406,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 75,
+      "executable_h1": -0.001259508295993307,
+      "executable_h3": -0.0005601994505425589,
+      "executable_h5": 0.000290108133936204,
+      "expiry_id": "E03",
+      "n_history": 11,
+      "optimistic_h1": 0.0014901477423383785,
+      "optimistic_h3": 0.0014755519028343289,
+      "optimistic_h5": 0.002233992766101153,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.585886978650389,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004568446326756112,
+      "rolling_std": 0.0005382474495544463,
+      "start_date": "2026-09-16",
+      "z": -3.585886978650389
+    },
+    {
+      "R": 0.002868991252452112,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 73,
+      "executable_h1": -0.0005456036110385093,
+      "executable_h3": 0.00030470397344025367,
+      "executable_h5": -8.70939857343803e-05,
+      "expiry_id": "E03",
+      "n_history": 13,
+      "optimistic_h1": 0.0012449124564892573,
+      "optimistic_h3": 0.0020033533197560817,
+      "optimistic_h5": 0.0013121163834338956,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.080063503660835,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004386135457605361,
+      "rolling_std": 0.0007293739842476594,
+      "start_date": "2026-09-18",
+      "z": -2.080063503660835
+    },
+    {
+      "R": 0.005285585511759425,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 40,
+      "executable_h1": -0.0001468986609956648,
+      "executable_h3": 0.0013593046447984039,
+      "executable_h5": 0.0004438540130352747,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": 0.000441622370421408,
+      "optimistic_h3": 0.0007633511930256404,
+      "optimistic_h5": 0.0025211590955117862,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.0625178825416386,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004325839008256736,
+      "rolling_std": 0.0004653276035211848,
+      "start_date": "2026-10-21",
+      "z": 2.0625178825416386
+    },
+    {
+      "R": 0.002764426416247639,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 33,
+      "executable_h1": 0.0003242776376529543,
+      "executable_h3": -0.0007956292747705739,
+      "executable_h5": -0.0007650044026665261,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": 0.0016356827120551035,
+      "optimistic_h3": 0.001099049858592827,
+      "optimistic_h5": 0.0006466421531919212,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.154861206898715,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004428845686212679,
+      "rolling_std": 0.000527572898080418,
+      "start_date": "2026-10-28",
+      "z": -3.154861206898715
+    },
+    {
+      "R": 0.0028664961970064832,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": false
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 6,
+      "executable_h1": null,
+      "executable_h3": null,
+      "executable_h5": null,
+      "expiry_id": "E03",
+      "n_history": 20,
+      "optimistic_h1": 0.0006014071629883741,
+      "optimistic_h3": null,
+      "optimistic_h5": null,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.1468451150341066,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.00411380906480657,
+      "rolling_std": 0.0005809980697095008,
+      "start_date": "2026-11-24",
+      "z": -2.1468451150341066
+    },
+    {
+      "R": 0.0051062406750013055,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 106,
+      "executable_h1": -0.0014330506284627037,
+      "executable_h3": -0.0011726507283217205,
+      "executable_h5": -0.0003977626622699371,
+      "expiry_id": "E04",
+      "n_history": 11,
+      "optimistic_h1": 0.0006994419733127952,
+      "optimistic_h3": 4.5440634851917454e-05,
+      "optimistic_h5": 0.00024128408384533912,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.5405769246405665,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.006480909886360734,
+      "rolling_std": 0.000388261359834452,
+      "start_date": "2026-09-16",
+      "z": -3.5405769246405665
+    },
+    {
+      "R": 0.004372632019851397,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 104,
+      "executable_h1": -0.0005186493898608428,
+      "executable_h3": 0.0002562386761909407,
+      "executable_h5": -0.00032762339461599004,
+      "expiry_id": "E04",
+      "n_history": 13,
+      "optimistic_h1": 0.0007790492900018259,
+      "optimistic_h3": 0.0009748927389952476,
+      "optimistic_h5": 0.0017487243540351208,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -3.5964784261134652,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.00632322554409873,
+      "rolling_std": 0.0005423620812193337,
+      "start_date": "2026-09-18",
+      "z": -3.5964784261134652
+    },
+    {
+      "R": 0.00388991603877987,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 93,
+      "executable_h1": -0.0005666083724497574,
+      "executable_h3": -0.00022250787929113842,
+      "executable_h5": -0.0006293827158536918,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": 0.000962556868798186,
+      "optimistic_h3": 0.0016852091035779258,
+      "optimistic_h5": 0.0007044474131583205,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.5215195637605126,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.005903006817849751,
+      "rolling_std": 0.000798364132486691,
+      "start_date": "2026-09-29",
+      "z": -2.5215195637605126
+    },
+    {
+      "R": 0.0029086758304854307,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 64,
+      "executable_h1": -0.00033478617940792136,
+      "executable_h3": -0.00052189511033119,
+      "executable_h5": -0.0014364425685041101,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": 0.0013214836139859012,
+      "optimistic_h3": -9.88037849848026e-06,
+      "optimistic_h5": 0.000364590199904338,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.427660153635757,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004566070603379624,
+      "rolling_std": 0.0006827128461172852,
+      "start_date": "2026-10-28",
+      "z": -2.427660153635757
+    },
+    {
+      "R": 0.0028987954519869505,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 59,
+      "executable_h1": -0.0004349983037503732,
+      "executable_h3": -0.0006419713574772621,
+      "executable_h5": -0.0007267250886829981,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": 0.0008094688821531915,
+      "optimistic_h3": -0.00010507857601972865,
+      "optimistic_h5": 1.5324532231099624e-05,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.028276092223658,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004466368356306321,
+      "rolling_std": 0.0007728597257194877,
+      "start_date": "2026-11-02",
+      "z": -2.028276092223658
+    },
+    {
+      "R": 0.005286801773823084,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 49,
+      "executable_h1": -0.0004679208027793128,
+      "executable_h3": -0.00025736115431411466,
+      "executable_h5": -0.0006301809331805165,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": 0.00022945637586320282,
+      "optimistic_h3": -0.0003817250691814525,
+      "optimistic_h5": 0.0004147887817883694,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.2531190064353277,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003754047306428606,
+      "rolling_std": 0.0006802811848893228,
+      "start_date": "2026-11-12",
+      "z": 2.2531190064353277
+    },
+    {
+      "R": 0.005525266200739194,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 45,
+      "executable_h1": 0.0003538202907305407,
+      "executable_h3": -1.899948813586117e-05,
+      "executable_h5": 0.0017362775641854705,
+      "expiry_id": "E04",
+      "n_history": 20,
+      "optimistic_h1": -0.00014326064226534256,
+      "optimistic_h3": 0.0006532532087044794,
+      "optimistic_h5": 0.0005209656299360911,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.086031119682507,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.00385061732490019,
+      "rolling_std": 0.0008027918951151052,
+      "start_date": "2026-11-16",
+      "z": 2.086031119682507
+    },
+    {
+      "R": 0.0033360021350413178,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 101,
+      "executable_h1": -0.0014181110080590188,
+      "executable_h3": -0.0009146582353828717,
+      "executable_h5": -0.002735518774484029,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.0011959727215353835,
+      "optimistic_h3": 0.0008993892082320492,
+      "optimistic_h5": -0.00037613682249042083,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.047621174793062,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004747403034287162,
+      "rolling_std": 0.0006892880951909888,
+      "start_date": "2026-10-20",
+      "z": -2.047621174793062
+    },
+    {
+      "R": 0.0031138638485176825,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 99,
+      "executable_h1": -0.0006180747220795374,
+      "executable_h3": -0.002438935261180695,
+      "executable_h5": -0.0008173709761003789,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": 0.0011215274947556845,
+      "optimistic_h3": -0.00015399853596678552,
+      "optimistic_h5": 0.00010509375712571987,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.0857827000699927,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004691671722282601,
+      "rolling_std": 0.0007564584142499463,
+      "start_date": "2026-10-22",
+      "z": -2.0857827000699927
+    },
+    {
+      "R": 0.002959865312550897,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 94,
+      "executable_h1": 0.0014225015235507304,
+      "executable_h3": 0.0009902235890790862,
+      "executable_h5": 0.000835768898131655,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": -0.001163409230458225,
+      "optimistic_h3": 0.00045815505462209116,
+      "optimistic_h5": 0.00038133653946958654,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.228842752118141,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004433946417746697,
+      "rolling_std": 0.0006613661299321961,
+      "start_date": "2026-10-27",
+      "z": -2.228842752118141
+    },
+    {
+      "R": 0.004974985521605954,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 79,
+      "executable_h1": 0.0006338680322693895,
+      "executable_h3": 0.00028781991480717004,
+      "executable_h5": -0.0003595869471575003,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": -0.0010626694389171132,
+      "optimistic_h3": -0.0004006195052720721,
+      "optimistic_h5": -0.0008004123349629293,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.297929555404911,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0033508845640724434,
+      "rolling_std": 0.0007067670780914487,
+      "start_date": "2026-11-11",
+      "z": 2.297929555404911
+    },
+    {
+      "R": 0.0063972419076805676,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 71,
+      "executable_h1": 0.001001087070106166,
+      "executable_h3": 0.001245467998093613,
+      "executable_h5": 0.0033728218431766607,
+      "expiry_id": "E05",
+      "n_history": 20,
+      "optimistic_h1": -0.0005466457071823128,
+      "optimistic_h3": 0.001926374272458774,
+      "optimistic_h5": 0.0017383480553427103,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.006921839932788,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003843143451433533,
+      "rolling_std": 0.001272644706648153,
+      "start_date": "2026-11-19",
+      "z": 2.006921839932788
+    },
+    {
+      "R": 0.002588892035111909,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 121,
+      "executable_h1": 0.0003664383001254828,
+      "executable_h3": 0.0005573635443653691,
+      "executable_h5": 0.0004608171901250204,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": -6.122663566631922e-05,
+      "optimistic_h3": 0.0008218621972611831,
+      "optimistic_h5": -0.0009425349375584292,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.787904504600271,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004643723804544185,
+      "rolling_std": 0.0007370524227216662,
+      "start_date": "2026-10-28",
+      "z": -2.787904504600271
+    },
+    {
+      "R": 0.0016463570975534796,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 114,
+      "executable_h1": -0.0017996642749753351,
+      "executable_h3": -0.0009869055895099363,
+      "executable_h5": 0.0011081821460083435,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 0.0013421254920171304,
+      "optimistic_h3": 0.0003409323888034501,
+      "optimistic_h5": 0.0007301436249849398,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.6375789688567735,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004080652938384635,
+      "rolling_std": 0.0009229281358299092,
+      "start_date": "2026-11-04",
+      "z": -2.6375789688567735
+    },
+    {
+      "R": 0.0011888183145952749,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 112,
+      "executable_h1": 1.428751370374402e-05,
+      "executable_h3": 0.002109375249222024,
+      "executable_h5": 0.002606589099968515,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 0.0007984711717616548,
+      "optimistic_h3": 0.0011876824079431446,
+      "optimistic_h5": 0.0041870320375547885,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.527935454502951,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003873130169346582,
+      "rolling_std": 0.0010618593326699882,
+      "start_date": "2026-11-06",
+      "z": -2.527935454502951
+    },
+    {
+      "R": 0.005375850352150063,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 106,
+      "executable_h1": -0.0009299554696857622,
+      "executable_h3": -0.0016561678617010075,
+      "executable_h5": -0.0029164510909763224,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 0.0007819717658246184,
+      "optimistic_h3": -0.0009170681412807215,
+      "optimistic_h5": -0.0015540987168989294,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.1446024771604586,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0031843397883845534,
+      "rolling_std": 0.0010218726253954343,
+      "start_date": "2026-11-12",
+      "z": 2.1446024771604586
+    },
+    {
+      "R": 0.006292918493430785,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 101,
+      "executable_h1": -0.0006799026210225403,
+      "executable_h3": -0.00018754110239869917,
+      "executable_h5": -0.00030594297934268683,
+      "expiry_id": "E06",
+      "n_history": 20,
+      "optimistic_h1": 4.2872045404332426e-05,
+      "optimistic_h3": -0.0012174111838709825,
+      "optimistic_h5": 0.0011817828432596133,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.3326944107706673,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.003377620982352865,
+      "rolling_std": 0.0012497554320091049,
+      "start_date": "2026-11-17",
+      "z": 2.3326944107706673
+    },
+    {
+      "R": 0.0016690032712463874,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 154,
+      "executable_h1": -0.001785722317793725,
+      "executable_h3": -0.00023305904032482581,
+      "executable_h5": -0.0015124904424833865,
+      "expiry_id": "E07",
+      "n_history": 18,
+      "optimistic_h1": 0.001745158780476847,
+      "optimistic_h3": 0.0023129888195048335,
+      "optimistic_h5": 0.00047103551695661756,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_low",
+          "value": -2.1375013317946387,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.004609283840318541,
+      "rolling_std": 0.0013755689998113376,
+      "start_date": "2026-10-28",
+      "z": -2.1375013317946387
+    },
+    {
+      "R": 0.006022457368502346,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 133,
+      "executable_h1": -6.79019573348429e-05,
+      "executable_h3": 0.002057348455594592,
+      "executable_h5": 8.96693490000846e-05,
+      "expiry_id": "E07",
+      "n_history": 20,
+      "optimistic_h1": -4.9703014591700144e-05,
+      "optimistic_h3": 0.0007722795887071749,
+      "optimistic_h5": -0.0004372052760108812,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.1945621261106223,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0031598651800854908,
+      "rolling_std": 0.0013044024383534628,
+      "start_date": "2026-11-18",
+      "z": 2.1945621261106223
+    },
+    {
+      "R": 0.007033784030030279,
+      "checks": [
+        {
+          "code": "liquidity_ok",
+          "value": true
+        },
+        {
+          "code": "outside_delivery_window",
+          "value": true
+        },
+        {
+          "code": "days_to_expiry_at_least_8",
+          "value": true
+        },
+        {
+          "code": "next_session_entry_available",
+          "value": true
+        }
+      ],
+      "days_to_expiry": 163,
+      "executable_h1": 0.00034989732666600333,
+      "executable_h3": 0.0029947813659843897,
+      "executable_h5": -0.0006820899727482503,
+      "expiry_id": "E08",
+      "n_history": 12,
+      "optimistic_h1": 0.0010700418003482268,
+      "optimistic_h3": 0.0028503098755187257,
+      "optimistic_h5": 0.0012368184524431565,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "reasons": [
+        {
+          "code": "z_high",
+          "value": 2.3246005595801162,
+          "window": 20
+        }
+      ],
+      "rolling_mean": 0.0026832594799641543,
+      "rolling_std": 0.0018715148854872266,
+      "start_date": "2026-11-18",
+      "z": 2.3246005595801162
+    }
+  ],
+  "generated_from_run": "e1e0981103ce947e0364f7afb8eb3a6809860b5497a4b84cbaddbacd1317ebd4",
+  "schema_version": 1
+}
