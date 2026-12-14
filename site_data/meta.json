@@ -12,7 +12,7 @@
     "Backtest results are historical and do not predict future performance.",
     "Public exports omit raw quoted prices, absolute trading volume, open interest, and exchange value."
   ],
-  "generated_from_run": "e1e0981103ce947e0364f7afb8eb3a6809860b5497a4b84cbaddbacd1317ebd4",
+  "generated_from_run": "6a38aa520b65b4c9cb4fa9ccfe21ebb01fc365782fe93f6725962f4d24096c8d",
   "mode": "public",
   "schema_version": 1,
   "sealed_data_policy": "Dates after 2026-11-30 are excluded from development outputs; sealed inventory exposes counts only.",
@@ -28,7 +28,7 @@
       "step": "inventory"
     },
     {
-      "reason": "exit code 0; output C:\\kanakvinimya\\KanakVinimya\\data\\processed\\gold_all.parquet",
+      "reason": "exit code 0; output",
       "status": "PASS",
       "step": "build_dataset"
     },
@@ -43,32 +43,32 @@
       "step": "reconcile"
     },
     {
-      "reason": "exit code 0; output C:\\kanakvinimya\\KanakVinimya\\data\\processed\\gold_normalized.parquet",
+      "reason": "exit code 0; output",
       "status": "PASS",
       "step": "normalize"
     },
     {
-      "reason": "exit code 0; output C:\\kanakvinimya\\KanakVinimya\\data\\processed\\pairs.parquet",
+      "reason": "exit code 0; output",
       "status": "PASS",
       "step": "pairs"
     },
     {
-      "reason": "780 signal rows; report C:\\kanakvinimya\\KanakVinimya\\data\\processed\\stage3_report.txt",
+      "reason": "780 signal rows; report",
       "status": "PASS",
       "step": "signals"
     },
     {
-      "reason": "research-only report written: C:\\kanakvinimya\\KanakVinimya\\data\\processed\\stage4a_report.txt",
+      "reason": "research-only report written",
       "status": "PASS",
       "step": "diagnostics [research-only]"
     },
     {
-      "reason": "research-only report written: C:\\kanakvinimya\\KanakVinimya\\data\\processed\\backtest_report.txt",
+      "reason": "research-only report written",
       "status": "PASS",
       "step": "backtest [research-only]"
     },
     {
-      "reason": "report written: C:\\kanakvinimya\\KanakVinimya\\data\\processed\\stage4c_report.txt",
+      "reason": "report written",
       "status": "PASS",
       "step": "noise_stationarity [research-only]"
     },

@@ -167,9 +167,14 @@
   "generated_from_run": "string",
   "per_pair_view": [
     {
+      "breakeven_bps": "null",
       "brokerage_model": "string",
+      "fees": "number",
       "fees_per_trade": "number",
+      "gross": "number",
       "gross_edge_per_trade": "number",
+      "horizon": "integer",
+      "net": "number",
       "net_per_trade": "number",
       "net_total": "number",
       "pair": "string",
@@ -180,2209 +185,10081 @@
     }
   ],
   "per_size": {
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDGUINEA/GOLDTEN|SEPTEMBER|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|ats_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|ats_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|ats_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|ats_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|flat_20|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|flat_20|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|flat_20|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|flat_20|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|upstox_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|upstox_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|upstox_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|upstox_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|zerodha_style|0.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|0.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|zerodha_style|10.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|10.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|zerodha_style|2.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|2.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       }
     },
-    "GOLDPETAL/GOLDTEN|SEPTEMBER|zerodha_style|5.0": {
+    "GOLDGUINEA/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|5.0": {
       "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
       },
       "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
         "fees_per_trade": "number",
+        "gross": "number",
         "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|1|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|3|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDGUINEA/GOLDTEN|SEPTEMBER|5|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|1|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|3|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|COMBINED (HEADLINE)|5|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|1|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|3|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|OCTOBER-NOVEMBER|5|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|1|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|3|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|ats_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|ats_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|ats_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|ats_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|flat_20|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|flat_20|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|flat_20|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|flat_20|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|upstox_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|upstox_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|upstox_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|upstox_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|zerodha_style|0.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|zerodha_style|10.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|zerodha_style|2.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      }
+    },
+    "GOLDPETAL/GOLDTEN|SEPTEMBER|5|zerodha_style|5.0": {
+      "1": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "20": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
+        "net_per_trade": "number",
+        "net_total": "number",
+        "trades": "integer"
+      },
+      "5": {
+        "breakeven_bps": "null",
+        "fees": "number",
+        "fees_per_trade": "number",
+        "gross": "number",
+        "gross_edge_per_trade": "number",
+        "net": "number",
         "net_per_trade": "number",
         "net_total": "number",
         "trades": "integer"
@@ -2415,14 +10292,26 @@
   "generated_from_run": "string",
   "headline_template": [
     {
+      "config": {
+        "horizon": "integer",
+        "model": "string",
+        "size": "integer",
+        "slippage_bps": "integer",
+        "view": "string"
+      },
+      "fees": "number",
       "fees_per_trade": "number",
-      "gross_edge_per_trade": "number",
-      "headline_net": "number",
-      "pair": "string"
+      "gross": "number",
+      "gross_per_trade": "number",
+      "net": "number",
+      "net_per_trade": "number",
+      "pair": "string",
+      "trades": "integer"
     }
   ],
   "schema_version": "integer",
-  "stopped_search_statement": "string"
+  "search_status": "string",
+  "variant_2_gate": "string"
 }
 ```
 

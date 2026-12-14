@@ -1,19 +1,42 @@
 {
-  "generated_from_run": "e1e0981103ce947e0364f7afb8eb3a6809860b5497a4b84cbaddbacd1317ebd4",
+  "generated_from_run": "6a38aa520b65b4c9cb4fa9ccfe21ebb01fc365782fe93f6725962f4d24096c8d",
   "headline_template": [
     {
-      "fees_per_trade": 296.7383019407407,
-      "gross_edge_per_trade": 213.77777777777777,
-      "headline_net": -2239.9341524,
-      "pair": "GOLDGUINEA/GOLDTEN"
+      "config": {
+        "horizon": 3,
+        "model": "zerodha_style",
+        "size": 1,
+        "slippage_bps": 0,
+        "view": "COMBINED (HEADLINE)"
+      },
+      "fees": 6767.723894,
+      "fees_per_trade": 294.24886495652174,
+      "gross": 3596.0,
+      "gross_per_trade": 156.34782608695653,
+      "net": -3171.7238939999993,
+      "net_per_trade": -137.90103886956518,
+      "pair": "GOLDGUINEA/GOLDTEN",
+      "trades": 23
     },
     {
-      "fees_per_trade": 144.16390186580645,
-      "gross_edge_per_trade": -45.483870967741936,
-      "headline_net": -5879.080957839999,
-      "pair": "GOLDPETAL/GOLDTEN"
+      "config": {
+        "horizon": 3,
+        "model": "zerodha_style",
+        "size": 1,
+        "slippage_bps": 0,
+        "view": "COMBINED (HEADLINE)"
+      },
+      "fees": 3018.798922,
+      "fees_per_trade": 143.75232961904763,
+      "gross": 662.0,
+      "gross_per_trade": 31.523809523809526,
+      "net": -2356.7989219999995,
+      "net_per_trade": -112.22852009523807,
+      "pair": "GOLDPETAL/GOLDTEN",
+      "trades": 21
     }
   ],
   "schema_version": 1,
-  "stopped_search_statement": "NOT PROMISING - stop signal search on this data"
+  "search_status": "stopped",
+  "variant_2_gate": "FAIL"
 }

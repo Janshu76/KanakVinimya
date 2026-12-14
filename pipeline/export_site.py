@@ -331,20 +331,25 @@ def _backtest(root: Path, generated_from_run: str):
 def _edge_survival(root: Path, generated_from_run: str, bt: dict):
     entries = []
     for row in bt["summaries"]:
-        entries.append({"pair": row["pair"], "view": row["view"], "size": row["size"],
+        entries.append({"pair": row["pair"], "view": row["view"], "horizon": row["horizon"],
+                        "size": row["size"],
                         "brokerage_model": row["brokerage_model"], "slippage_bps": row["slippage_bps"],
                         "trades": row["trades"],
+                        "gross": row["gross"], "fees": row["fees"], "net": row["net"],
+                        "breakeven_bps": row["breakeven_bps"],
                         "gross_edge_per_trade": row["gross"] / row["trades"] if row["trades"] else None,
                         "fees_per_trade": row["fees"] / row["trades"] if row["trades"] else None,
                         "net_per_trade": row["net"] / row["trades"] if row["trades"] else None,
                         "net_total": row["net"]})
     by_size = {}
     for row in entries:
-        key = f"{row['pair']}|{row['view']}|{row['brokerage_model']}|{row['slippage_bps']}"
+        key = f"{row['pair']}|{row['view']}|{row['horizon']}|{row['brokerage_model']}|{row['slippage_bps']}"
         by_size.setdefault(key, {})[str(row["size"])] = {
             "gross_edge_per_trade": row["gross_edge_per_trade"],
             "fees_per_trade": row["fees_per_trade"], "net_per_trade": row["net_per_trade"],
-            "net_total": row["net_total"], "trades": row["trades"]}
+            "net_total": row["net_total"], "trades": row["trades"],
+            "gross": row["gross"], "fees": row["fees"], "net": row["net"],
+            "breakeven_bps": row["breakeven_bps"]}
     _write_json(root, "edge_survival.json", {"generated_from_run": generated_from_run,
                                               "per_pair_view": entries, "per_size": by_size})
     return entries
@@ -367,18 +372,40 @@ def _research(root: Path, generated_from_run: str):
 
 def _findings(root: Path, generated_from_run: str, backtest_data: dict, edge: list[dict], research: dict):
     findings = []
-    for pair in sorted({x["pair"] for x in edge}):
-        rows = [x for x in edge if x["pair"] == pair and x["view"].startswith("COMBINED") and
-                x["size"] == 1 and x["brokerage_model"] == "zerodha_style" and x["slippage_bps"] == 0]
-        val = rows[0] if rows else None
-        findings.append({"pair": pair,
-                         "headline_net": val["net_total"] if val else None,
-                         "fees_per_trade": val["fees_per_trade"] if val else None,
-                         "gross_edge_per_trade": val["gross_edge_per_trade"] if val else None})
-    stopped = any("NOT PROMISING - stop signal search on this data" in str(x) for x in research.get("variant_2_gate", []))
+    primary_config = {"view": "COMBINED (HEADLINE)", "horizon": 3, "size": 1,
+                      "model": "zerodha_style", "slippage_bps": 0}
+    primary_cells = [row for row in backtest_data["summaries"]
+                     if row["view"] == primary_config["view"] and row["horizon"] == primary_config["horizon"]
+                     and row["size"] == primary_config["size"]
+                     and row["brokerage_model"] == primary_config["model"]
+                     and row["slippage_bps"] == primary_config["slippage_bps"]]
+    for row in sorted(primary_cells, key=lambda x: x["pair"]):
+        trades = row["trades"]
+        findings.append({"pair": row["pair"], "config": primary_config, "trades": trades,
+                         "gross": row["gross"], "fees": row["fees"], "net": row["net"],
+                         "gross_per_trade": row["gross"] / trades if trades else None,
+                         "fees_per_trade": row["fees"] / trades if trades else None,
+                         "net_per_trade": row["net"] / trades if trades else None})
+    gate_rows = [str(x) for x in research.get("variant_2_gate", [])]
+    overall = next((x for x in gate_rows if x.casefold().startswith("overall:")), "")
+    stopped = "fail" in overall.casefold() or "not promising" in overall.casefold()
     _write_json(root, "findings.json", {"generated_from_run": generated_from_run,
                                          "headline_template": findings,
-                                         "stopped_search_statement": "NOT PROMISING - stop signal search on this data" if stopped else None})
+                                         "variant_2_gate": "FAIL" if stopped else "PASS",
+                                         "search_status": "stopped" if stopped else "active"})
+
+
+def _public_step_statuses(statuses):
+    """Keep compact step results while removing absolute paths from reasons."""
+    result = []
+    absolute_path = re.compile(r"(?i)(?:\b[A-Z]:[\\/][^\s,;)]*|(?<![\w])/(?:[^\s,;)]*/?)+)")
+    for item in statuses:
+        reason = str(item.get("reason", ""))
+        reason = absolute_path.sub("", reason)
+        reason = re.sub(r"\s+", " ", reason).strip(" ;,.:-")[:160]
+        result.append({"step": str(item.get("step", "")), "status": str(item.get("status", "")),
+                       "reason": reason})
+    return result
 
 
 def extract_final_test_counts(text: str) -> dict:
@@ -448,12 +475,15 @@ def _validate_public(root: Path):
                     walk(v, location, field)
             elif isinstance(x, float) and not math.isfinite(x):
                 raise ValueError(f"non-finite number in {path}")
+            elif isinstance(x, str) and (re.search(r"(?i)\b[A-Z]:[\\/]|\\\\", x) or re.search(r"\\[^\s]+", x)):
+                raise ValueError(f"absolute filesystem path in public export {path} ({location})")
             elif isinstance(x, str) and field in market_date_fields:
                 for date_text in re.findall(r"\b\d{4}-\d{2}-\d{2}\b", x):
                     if pd.Timestamp(date_text) > CUTOFF:
                         raise ValueError(f"post-cutoff market-data date in public export {path} ({field})")
         if "schema_version" not in data or "generated_from_run" not in data:
             raise ValueError(f"missing version/run provenance in {path}")
+        walk(data)
         if path.name == "final_test.json":
             # Only a count-only sealed summary is present; no trade details or dates.
             for key in ("sealed_sessions", "flagged_episodes", "trades"):
@@ -461,7 +491,6 @@ def _validate_public(root: Path):
                 if value is not None and (isinstance(value, bool) or not isinstance(value, int)):
                     raise ValueError(f"final-test {key} must be a count")
             continue
-        walk(data)
 
 
 def build_export(root: Path, mode: str, generated_from_run: str, step_statuses=None):
@@ -478,7 +507,7 @@ def build_export(root: Path, mode: str, generated_from_run: str, step_statuses=N
     _write_json(root, "meta.json", {"generated_from_run": generated_from_run,
         "development_period": stage3.get("development_period"),
         "sealed_data_policy": "Dates after 2026-11-30 are excluded from development outputs; sealed inventory exposes counts only.",
-        "step_statuses": statuses, "costs_sources": [source_text] if source_text else [],
+        "step_statuses": _public_step_statuses(statuses), "costs_sources": [source_text] if source_text else [],
         "costs_retrieved": costs_cfg.get("retrieved"), "disclaimers": [
             "Descriptive research output; not investment advice.",
             "Backtest results are historical and do not predict future performance.",

@@ -85,6 +85,86 @@ def test_public_export_prohibits_raw_price_and_open_interest_keys(tmp_path):
         export_site._validate_public(tmp_path)
 
 
+def test_edge_survival_retains_every_backtest_cell(tmp_path):
+    summaries = []
+    for view_i, view in enumerate(("COMBINED (HEADLINE)", "SEPTEMBER", "OCTOBER-NOVEMBER")):
+        for pair_i, pair in enumerate(("GOLDPETAL/GOLDTEN", "GOLDGUINEA/GOLDTEN")):
+            for horizon in (1, 3, 5):
+                for size in (1, 5, 20):
+                    for model_i, model in enumerate(("flat_20", "zerodha_style", "upstox_style", "ats_style")):
+                        for slip_i, slip in enumerate((0, 2, 5, 10)):
+                            index = len(summaries)
+                            summaries.append({"view": view, "pair": pair, "horizon": horizon, "size": size,
+                                "brokerage_model": model, "slippage_bps": slip, "trades": index + 1,
+                                "gross": index + 0.1, "fees": index + 0.2, "net": index - 0.1,
+                                "breakeven_bps": index + 0.3})
+    entries = export_site._edge_survival(tmp_path, "fixture", {"summaries": summaries})
+    assert len(entries) == len(summaries)
+    edge_data = json.loads((tmp_path / "edge_survival.json").read_text(encoding="utf-8"))
+    cells = {(x["view"], x["pair"], x["horizon"], x["size"], x["brokerage_model"], x["slippage_bps"]): x
+             for x in entries}
+    assert len(cells) == len(summaries)
+    for row in summaries:
+        cell = cells[(row["view"], row["pair"], row["horizon"], row["size"],
+                      row["brokerage_model"], row["slippage_bps"])]
+        for field in ("gross", "fees", "net", "breakeven_bps"):
+            assert cell[field] == row[field]
+        per_size_key = (f"{row['pair']}|{row['view']}|{row['horizon']}|"
+                        f"{row['brokerage_model']}|{row['slippage_bps']}")
+        sized = edge_data["per_size"][per_size_key][str(row["size"])]
+        for field in ("gross", "fees", "net", "breakeven_bps"):
+            assert sized[field] == row[field]
+
+
+def test_findings_use_primary_backtest_cells_and_verified_headlines(tmp_path):
+    expected = {
+        "GOLDPETAL/GOLDTEN": (21, 662.0, 3018.7989, -2356.7989),
+        "GOLDGUINEA/GOLDTEN": (23, 3596.0, 6767.7239, -3171.7239),
+    }
+    summaries = [{"pair": pair, "view": "COMBINED (HEADLINE)", "horizon": 3, "size": 1,
+        "brokerage_model": "zerodha_style", "slippage_bps": 0, "trades": trades,
+        "gross": gross, "fees": fees, "net": net}
+        for pair, (trades, gross, fees, net) in expected.items()]
+    # Distractor rows prove the selection includes the registered horizon.
+    summaries.insert(0, {**summaries[0], "horizon": 1, "trades": 31, "gross": -1410.0,
+                         "fees": 4469.0809, "net": -5879.0809})
+    export_site._findings(tmp_path, "fixture", {"summaries": summaries}, [],
+                          {"variant_2_gate": ["Overall: FAIL"]})
+    data = json.loads((tmp_path / "findings.json").read_text(encoding="utf-8"))
+    actual = {row["pair"]: row for row in data["headline_template"]}
+    assert set(actual) == set(expected)
+    for pair, (trades, gross, fees, net) in expected.items():
+        row = actual[pair]
+        assert row["config"] == {"view": "COMBINED (HEADLINE)", "horizon": 3, "size": 1,
+                                  "model": "zerodha_style", "slippage_bps": 0}
+        assert row["trades"] == trades
+        assert row["gross"] == pytest.approx(gross, abs=1e-4)
+        assert row["fees"] == pytest.approx(fees, abs=1e-4)
+        assert row["net"] == pytest.approx(net, abs=1e-4)
+        assert row["gross_per_trade"] == pytest.approx(gross / trades)
+        assert row["fees_per_trade"] == pytest.approx(fees / trades)
+        assert row["net_per_trade"] == pytest.approx(net / trades)
+    assert data["variant_2_gate"] == "FAIL"
+    assert data["search_status"] == "stopped"
+    assert "stopped_search_statement" not in data
+
+
+def test_public_export_rejects_absolute_paths_in_any_json(tmp_path):
+    export_site._write_json(tmp_path, "meta.json", {"generated_from_run": "abc"})
+    export_site._write_json(tmp_path, "nested/final_test.json", {"generated_from_run": "abc",
+        "sealed_sessions": 1, "flagged_episodes": 0, "trades": 0,
+        "process_note": "C:\\private\\report.txt"})
+    with pytest.raises(ValueError, match="absolute filesystem path"):
+        export_site._validate_public(tmp_path)
+
+
+def test_public_step_statuses_strip_absolute_paths():
+    statuses = export_site._public_step_statuses([{"step": "build", "status": "PASS",
+        "reason": "exit code 0; output C:\\Users\\me\\project\\data\\out.parquet"}])
+    assert statuses == [{"step": "build", "status": "PASS", "reason": "exit code 0; output"}]
+    assert not any("\\" in value for value in statuses[0].values())
+
+
 def test_final_test_export_parser_retains_counts_only():
     source = ("Sealed sessions: 4 (2026-12-01 through 2026-12-04).\n"
               "RECONCILIATION: 2 sealed dates; overall PARTIAL.\n"

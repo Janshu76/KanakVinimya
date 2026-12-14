@@ -1,0 +1,3 @@
+export function LoadingState() { return <main className="state-panel" aria-live="polite"><span className="spinner" />Loading public research exports…</main>; }
+export function ErrorState({ message }: { message: string }) { return <main className="state-panel error-state" role="alert"><span className="state-mark">!</span><div><h1>Research data could not be opened</h1><p>{message}</p><p>Check that the public export is present and its schema version is supported.</p></div></main>; }
+export function EmptyState({ label }: { label: string }) { return <div className="state-panel"><h2>No exported {label} found</h2><p>This view needs data that is not present in the public export.</p></div>; }

@@ -8,7 +8,7 @@
     "Overall: NOT PROMISING - stop signal search on this data",
     "OUTLIER SENSITIVITY — executable h=3 episode-start changes; descriptive only"
   ],
-  "generated_from_run": "e1e0981103ce947e0364f7afb8eb3a6809860b5497a4b84cbaddbacd1317ebd4",
+  "generated_from_run": "6a38aa520b65b4c9cb4fa9ccfe21ebb01fc365782fe93f6725962f4d24096c8d",
   "noise_stationarity_and_outlier_rows": [
     "STAGE 4c — NOISE AND STATIONARITY (research-only)",
     "R comes from pairs data. Rows after 2026-11-30 are sealed and excluded.",
