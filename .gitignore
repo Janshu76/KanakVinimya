@@ -4,6 +4,8 @@
 # Data: raw files are large (~16 MB each) and processed files can be rebuilt
 data/raw/
 data/processed/
+data/final_test/
+data/
 
 # Python clutter
 __pycache__/

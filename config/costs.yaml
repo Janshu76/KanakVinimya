@@ -1,0 +1,17 @@
+# Percentages are expressed in percent (0.0021 means 0.0021%).
+retrieved: "2026-12-13"
+sources:
+  - "zerodha.com/charges (commodity futures); user confirmed all broker figures as verified on 2026-12-13"
+statutory:
+  exchange_txn_pct: 0.0021
+  sebi_per_crore: 10
+  ctt_pct_sell: 0.01
+  stamp_pct_buy: 0.002
+  gst_pct: 18
+brokerage_models:
+  flat_20: {type: flat, flat_per_order: 20}
+  zerodha_style: {type: min_flat_pct, flat_per_order: 20, pct_cap: 0.03}
+  upstox_style: {type: min_flat_pct, flat_per_order: 20, pct_cap: 0.05}
+  ats_style: {type: pct, pct: 0.01}
+physical_delivery_pct: 0.25
+slippage_bps_grid: [0, 2, 5, 10]

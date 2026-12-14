@@ -1,0 +1,19 @@
+# fixed in advance on 2026-12-13, do not change after seeing results
+pairs:
+  - name: GOLDPETAL/GOLDTEN
+    symbol_a: GOLDPETAL
+    symbol_b: GOLDTEN
+  - name: GOLDGUINEA/GOLDTEN
+    symbol_a: GOLDGUINEA
+    symbol_b: GOLDTEN
+window: 20
+min_history: 10
+z_threshold: 2.0
+min_traded_grams: 100
+evaluation_horizons: [1, 3, 5]
+sealed_period:
+  start: "2026-12-01"
+  end: "2099-12-31"
+development_period:
+  start: "2026-09-01"
+  end: "2026-11-30"

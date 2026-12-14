@@ -1,0 +1,6 @@
+pandas>=2.2,<3
+pyarrow>=17
+lxml>=5
+PyYAML>=6
+pytest>=8
+statsmodels>=0.14,<0.16

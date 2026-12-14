@@ -1,13 +1,21 @@
 import hashlib
 import re
 import sys
+import argparse
 from pathlib import Path
 import pandas as pd
-from ingest import load_bhavcopy
+try:
+    from . import paths
+except ImportError:  # pragma: no cover - direct script invocation
+    import paths
+try:  # Supports both `python -m pipeline.build_dataset` and direct script runs.
+    from .ingest import load_bhavcopy
+except ImportError:  # pragma: no cover - exercised by the documented direct CLI
+    from ingest import load_bhavcopy
 
-RAW = Path("data/raw")
-INTERIM = Path("data/interim")          # one small gold-only Parquet per raw file (a cache)
-OUT = Path("data/processed/gold_all.parquet")
+RAW = paths.RAW_DIR
+INTERIM = paths.INTERIM_DIR          # one small gold-only Parquet per raw file (a cache)
+OUT = paths.PROCESSED_DIR / "gold_all.parquet"
 
 def requested_date(path: Path) -> pd.Timestamp:
     m = re.search(r"(\d{2})(\d{2})(\d{4})", path.stem)      # ddmmyyyy in the file name
@@ -22,17 +30,31 @@ def gold_only(df: pd.DataFrame) -> pd.DataFrame:
 def sha256_of(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def main() -> int:
-    files = sorted(RAW.glob("BhavCopy*.xls"))
+def main(raw_dir: Path | None = None, files: list[Path] | None = None) -> int:
+    """Build the cache and combined dataset from the selected source folder."""
+    source_dir = raw_dir if raw_dir is not None else RAW
+    if files is None:
+        if raw_dir is not None or RAW != paths.RAW_DIR:
+            files, _ = paths.print_bhavcopy_inventory((source_dir,))
+        else:
+            files, _ = paths.print_bhavcopy_inventory()
+    else:
+        files = sorted(Path(f) for f in files)
+    files, held_back = paths.split_development_and_sealed(files)
+    if held_back:
+        print(f"SEALED: {len(held_back)} files held back ("
+              f"{paths.bhavcopy_filename_date(held_back[0])} to "
+              f"{paths.bhavcopy_filename_date(held_back[-1])}), not analysed")
     if not files:
-        print(f"No files found in {RAW}"); return 1
+        print(f"No bhavcopy files found in {source_dir}"); return 1
     INTERIM.mkdir(parents=True, exist_ok=True)
 
     frames, problems, reused = [], [], 0
     for f in files:
         try:
             req = requested_date(f)
-            cache = INTERIM / f"{f.stem}.parquet"
+            source_id = hashlib.sha256(str(f.resolve()).encode("utf-8")).hexdigest()[:10]
+            cache = INTERIM / f"{f.stem}_{source_id}.parquet"
 
             # reuse the cached result only if it came from exactly this file's bytes
             if cache.exists():
@@ -80,5 +102,15 @@ def main() -> int:
         print("PROBLEM:", p)
     return 1 if problems else 0
 
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    """Parse CLI options separately so input selection can be tested offline."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input-dir", type=Path,
+                        help=f"directory containing source bhavcopies (default: recursive configured discovery)")
+    return parser.parse_args(argv)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    args = parse_args()
+    sys.exit(main(args.input_dir))
